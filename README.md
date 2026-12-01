@@ -1,4 +1,4 @@
-#AI-Powered Project Evaluation Automation System
+# AI-Powered Project Evaluation Automation System
 An AI-assisted system that evaluates student projects by analysing public GitHub repositories against a structured, seven-category rubric. It combines a Streamlit interface, n8n workflow automation, Google Gemini models, GitHub REST API integration, and Supabase with pgvector.
 Project status: Working prototype. The evaluation workflow has been demonstrated end to end. Large-scale or 500-user concurrent capacity has not been load-tested and is not claimed.
 
